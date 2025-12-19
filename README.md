@@ -1,4 +1,4 @@
-# 照片墙 - 项目进度展示（Streamlit）
+# Mad panels 焦虑照片墙
 
 这是一个用 Streamlit 写的照片墙应用，用来展示项目 panel。面板的尺寸会随创建时间增长而放大（即越久未更新的 panel 越大）。
 
