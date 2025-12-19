@@ -7,3 +7,4 @@ dependencies:
   - pip:
     - streamlit
     - Pillow
+    - st_click_detector
