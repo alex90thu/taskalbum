@@ -42,6 +42,27 @@ conda activate taskalbum
 python main.py
 ```
 
+### 方法三：使用 Docker（推荐）
+
+1. 构建 Docker 镜像：
+
+```bash
+docker build -t mad-panels .
+```
+
+注意：如果你在中国大陆，可能会遇到网络问题。在这种情况下，你可以尝试以下方法：
+- 使用代理
+- 配置 Docker 使用国内镜像加速器
+- 使用预先构建的镜像（如果有）
+
+2. 运行容器：
+
+```bash
+docker run -p 8080:8080 -v $(pwd)/data:/app/data mad-panels
+```
+
+这将启动应用并将本地的 `data` 目录挂载到容器中，以确保数据持久化。
+
 ## 配置文件说明
 
 应用使用默认的 NiceGUI 配置，默认监听所有网络接口。可以通过修改 [main.py](file:///home/guozehua/taskalbum/main.py) 最后的 `ui.run()` 调用来更改端口和地址。

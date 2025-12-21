@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  mad-panels:
+    build:
+      context: .
+      dockerfile: qnap.Dockerfile
+    image: mad-panels:latest
+    container_name: mad-panels
+    ports:
+      - "8080:8080"
+    volumes:
+      - mad-panels-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  mad-panels-data:
