@@ -5,6 +5,5 @@ dependencies:
   - python=3.10
   - pip
   - pip:
-    - streamlit
+    - nicegui
     - Pillow
-    - st_click_detector

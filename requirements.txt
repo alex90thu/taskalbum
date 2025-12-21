@@ -1,3 +1,2 @@
-streamlit
+nicegui
 Pillow
-st_click_detector
